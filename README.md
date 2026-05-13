@@ -1,0 +1,1 @@
+en este proyecto vamos a crear una pagina de recetas y al acabar tendre un dominio bastante sobresaliente de como haccer una web responsive con todos sus componentes y todo
